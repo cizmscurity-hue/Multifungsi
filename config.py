@@ -1,13 +1,13 @@
 import os as _os
 
-BOT_TOKEN = _os.environ.get("BOT_TOKEN", "8601332914:AAGaZeRBIi38gyeMrAWCNJSDI-5GWPl7eJY").strip()
-OWNER_ID = 6937393813
-CH_INFO = "https://t.me/LuanyiOTP2"
-NUMBER_BOT = "https://t.me/Luanyinumberbot"
-OTP_GROUPS = "https://t.me/LuanyiOTP"
+BOT_TOKEN = _os.environ.get("BOT_TOKEN", "9221625614:AAELwd-q40gTMoStKVhAzo1FcID7YRYcl_4").strip()
+OWNER_ID = 7958819352
+CH_INFO = "https://t.me/+LA9nHSeVM2JjNmI1"
+NUMBER_BOT = "https://t.me/Followmevofthyn_bot"
+OTP_GROUPS = "https://t.me/+AZBV0HXudXVjM2U1"
 ADMIN_CONTACT = "t.me/khanzaAura"
 BUY_VMOUS = "https://www.vmoscloud.com/invite/vmosagjrsfgo"
-CH_NUMBERS_ID = -1002196514202
+CH_NUMBERS_ID = -1005935984948
 
 PANELS = {
     "ksi": {
